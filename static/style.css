@@ -176,6 +176,11 @@ table.maps th { color: var(--muted); font-size: 12px; text-transform: uppercase;
 .badge.time { background: #4ea1ff22; color: var(--ct); border-color: #4ea1ff55; }
 .badge.tier { background: #7c5cff22; color: #b3a1ff; border-color: #7c5cff55; }
 .pct { margin-left: auto; font-weight: 700; }
+.badge.game { background: #1b2940; color: #9fb6d9; border: 1px solid #2c4263; }
+.badge.game.dota { background: #f8514918; color: #ff8b84; border-color: #f8514944; }
+.badge.game.cs2 { background: #ffa65718; color: #ffc08a; border-color: #ffa65744; }
+.pick { color: #4ade80; }
+.pick::after { content: " ✓"; font-size: 12px; }
 .muted { color: var(--muted); }
 .error { color: var(--dire); margin-top: 12px; font-size: 14px; display: none; }
 .section-title {

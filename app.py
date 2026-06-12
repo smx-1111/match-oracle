@@ -11,6 +11,8 @@ import json
 import math
 import os
 import re
+import threading
+import time
 from pathlib import Path
 
 import joblib
@@ -43,6 +45,17 @@ dota_ratings = json.loads(
 cs2_ratings = json.loads(
     (CS2_MODEL / "team_ratings.json").read_text(encoding="utf-8"))
 
+
+def _load_meta(model_dir: Path) -> dict:
+    f = model_dir / "meta.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+
+
+# form_beta is fitted by each trainer's backtest (0 = form doesn't help)
+DOTA_BETA = float(_load_meta(DOTA_MODEL).get("form_beta", 0.0))
+CS2_BETA = float(_load_meta(CS2_MODEL).get("form_beta", 0.0))
+ROSTER_BETA = 0.8  # heuristic: 14-day roster winrate diff (Dota only)
+
 HERO_BY_ID = {h["id"]: h["name"] for h in dota_bundle["heroes"]}
 
 
@@ -64,6 +77,13 @@ def sigmoid(x: float) -> float:
 
 def elo_prob(ra: float, rb: float) -> float:
     return 1.0 / (1.0 + 10 ** ((rb - ra) / 400.0))
+
+
+def team_prob(ta: dict, tb: dict, beta: float, extra_logit: float = 0.0) -> float:
+    """Elo log-odds + fitted recent-form term (+ optional extra term)."""
+    lo = math.log(10) * (ta["rating"] - tb["rating"]) / 400.0
+    lo += beta * (ta.get("recent_winrate", 0.5) - tb.get("recent_winrate", 0.5))
+    return sigmoid(lo + extra_logit)
 
 
 class UserError(Exception):
@@ -145,7 +165,7 @@ def dota_predict():
 
     if r_team and d_team:
         ta, tb = dota_resolve_team(r_team), dota_resolve_team(d_team)
-        p = elo_prob(ta["rating"], tb["rating"])
+        p = team_prob(ta, tb, DOTA_BETA)
         parts.append({"label": "Team Elo", "prob": p})
         out["radiant_team"] = ta
         out["dire_team"] = tb
@@ -180,7 +200,7 @@ def dota_live():
         ra = dota_ratings.get(str(g.get("team_id_radiant")))
         rb = dota_ratings.get(str(g.get("team_id_dire")))
         if ra and rb:
-            probs.append((0.65, elo_prob(ra["rating"], rb["rating"])))
+            probs.append((0.65, team_prob(ra, rb, DOTA_BETA)))
         players = g.get("players") or []
         r_picks = [p["hero_id"] for p in players
                    if p.get("team") == 0 and p.get("hero_id")]
@@ -272,7 +292,7 @@ def cs2_predict():
     bo = int(body.get("bo") or (len(maps) if len(maps) % 2 == 1 else 3))
 
     ta, tb = cs2_resolve_team(a), cs2_resolve_team(b)
-    p_elo = elo_prob(ta["rating"], tb["rating"])
+    p_elo = team_prob(ta, tb, CS2_BETA)
 
     out = {"team_a": {k: ta[k] for k in ("name", "rating", "games",
                                          "recent_winrate")},
@@ -323,9 +343,182 @@ def cs2_upcoming():
             }
             if ta and tb:
                 entry.update({"team_a": ta["name"], "team_b": tb["name"],
-                              "prob": elo_prob(ta["rating"], tb["rating"])})
+                              "prob": team_prob(ta, tb, CS2_BETA)})
             out.append(entry)
     return jsonify(out)
+
+
+# ------------------------------------------------- player roster form (dota)
+# Background worker: for Dota teams shown on the Today page, look up the
+# current 5-man roster (OpenDota /proPlayers) and each player's win/loss over
+# the last 14 days. Cached; refreshed gradually to respect rate limits.
+
+_od_lock = threading.Lock()
+_od_last = 0.0
+
+
+def od_get(path: str, params: dict | None = None):
+    global _od_last
+    with _od_lock:
+        wait = 1.1 - (time.time() - _od_last)
+        if wait > 0:
+            time.sleep(wait)
+        _od_last = time.time()
+    r = requests.get(f"https://api.opendota.com/api{path}",
+                     params=params, headers=UA, timeout=20)
+    r.raise_for_status()
+    return r.json()
+
+
+_roster_want: set[int] = set()
+_roster_cache: dict[int, dict] = {}
+_pro_players = {"data": [], "ts": 0.0}
+
+
+def _roster_worker():
+    while True:
+        try:
+            stale = [t for t in list(_roster_want)
+                     if t not in _roster_cache
+                     or time.time() - _roster_cache[t]["ts"] > 6 * 3600]
+            if stale:
+                if (not _pro_players["data"]
+                        or time.time() - _pro_players["ts"] > 86400):
+                    _pro_players["data"] = od_get("/proPlayers")
+                    _pro_players["ts"] = time.time()
+                for tid in stale[:8]:
+                    roster = [p for p in _pro_players["data"]
+                              if p.get("team_id") == tid
+                              and p.get("is_current_team_member")][:5]
+                    wins = games = 0
+                    for p in roster:
+                        try:
+                            wl = od_get(f"/players/{p['account_id']}/wl",
+                                        {"date": 14})
+                            wins += wl.get("win", 0)
+                            games += wl.get("win", 0) + wl.get("lose", 0)
+                        except Exception:
+                            pass
+                    _roster_cache[tid] = {
+                        # need a real sample before trusting the signal
+                        "form": (wins / games) if games >= 20 else None,
+                        "games": games, "players": len(roster),
+                        "ts": time.time(),
+                    }
+        except Exception:
+            pass
+        time.sleep(20)
+
+
+threading.Thread(target=_roster_worker, daemon=True).start()
+
+
+# ---------------------------------------------------------------- today page
+
+_today_cache = {"ts": 0.0, "data": None}
+GAME_DISCIPLINES = (("cs2", 1), ("dota", 4))
+
+
+def _bo3_list(disc: int, status: str) -> list:
+    r = requests.get(
+        "https://api.bo3.gg/api/v1/matches",
+        params={"page[limit]": 50, "sort": "start_date",
+                "filter[matches.status][eq]": status,
+                "filter[matches.discipline_id][eq]": disc},
+        headers=UA, timeout=20)
+    r.raise_for_status()
+    return r.json().get("results", [])
+
+
+def _slug_names(slug: str):
+    """'team-spirit-vs-navi-junior-12-06-2026' -> ('team-spirit', 'navi-junior')"""
+    if not slug or "-vs-" not in slug:
+        return None
+    left, right = slug.split("-vs-", 1)
+    right = "-".join(right.split("-")[:-3]) or right
+    return left, right
+
+
+_dota_name_index: dict | None = None
+
+
+def _match_dota_team(slug_part: str):
+    global _dota_name_index
+    if _dota_name_index is None:
+        _dota_name_index = {norm(t["name"]): (int(tid), t)
+                            for tid, t in dota_ratings.items()}
+    key = norm(slug_part)
+    if len(key) < 3:
+        return None
+    if key in _dota_name_index:
+        return _dota_name_index[key]
+    hits = [v for k, v in _dota_name_index.items()
+            if (key in k or k in key) and abs(len(k) - len(key)) <= 6]
+    if not hits:
+        return None
+    return max(hits, key=lambda v: v[1]["games"])
+
+
+def _build_today() -> dict:
+    rows, seen = [], set()
+    for game, disc in GAME_DISCIPLINES:
+        for status in ("current", "upcoming"):
+            try:
+                batch = _bo3_list(disc, status)
+            except Exception:
+                batch = []
+            for m in batch:
+                slug = m.get("slug")
+                if not slug or slug in seen:
+                    continue
+                seen.add(slug)
+                entry = {"game": game, "live": status == "current",
+                         "start": (m.get("start_date") or "")[:16],
+                         "tier": (m.get("tier") or "?").upper(),
+                         "bo": m.get("bo_type")}
+                if game == "cs2":
+                    ta = cs2_ratings.get(str(m.get("team1_id")))
+                    tb = cs2_ratings.get(str(m.get("team2_id")))
+                    if ta and tb:
+                        entry.update(
+                            team_a=ta["name"], team_b=tb["name"],
+                            prob=team_prob(ta, tb, CS2_BETA),
+                            form_a=ta["recent_winrate"],
+                            form_b=tb["recent_winrate"])
+                else:
+                    names = _slug_names(slug)
+                    if names:
+                        hit_a = _match_dota_team(names[0])
+                        hit_b = _match_dota_team(names[1])
+                        if hit_a and hit_b and hit_a[0] != hit_b[0]:
+                            (ida, ta), (idb, tb) = hit_a, hit_b
+                            _roster_want.update((ida, idb))
+                            ca = _roster_cache.get(ida)
+                            cb = _roster_cache.get(idb)
+                            extra, rf_a, rf_b = 0.0, None, None
+                            if (ca and cb and ca["form"] is not None
+                                    and cb["form"] is not None):
+                                rf_a, rf_b = ca["form"], cb["form"]
+                                extra = ROSTER_BETA * (rf_a - rf_b)
+                            entry.update(
+                                team_a=ta["name"], team_b=tb["name"],
+                                prob=team_prob(ta, tb, DOTA_BETA, extra),
+                                form_a=ta["recent_winrate"],
+                                form_b=tb["recent_winrate"],
+                                roster_a=rf_a, roster_b=rf_b)
+                if "prob" in entry:
+                    rows.append(entry)
+    rows.sort(key=lambda r: (not r["live"], r["start"]))
+    return {"updated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
+            "matches": rows[:80]}
+
+
+@app.get("/api/today")
+def today():
+    if not _today_cache["data"] or time.time() - _today_cache["ts"] > 600:
+        _today_cache["data"] = _build_today()
+        _today_cache["ts"] = time.time()
+    return jsonify(_today_cache["data"])
 
 
 @app.get("/")

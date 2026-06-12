@@ -16,12 +16,28 @@
   </header>
 
   <div class="tabs">
-    <button class="tab active" data-tab="dota">DOTA 2</button>
+    <button class="tab active" data-tab="today">TODAY</button>
+    <button class="tab" data-tab="dota">DOTA 2</button>
     <button class="tab" data-tab="cs2">CS2</button>
   </div>
 
+  <!-- ============================ TODAY ============================ -->
+  <section class="panel active" id="panel-today">
+    <div class="card">
+      <div class="section-title">TODAY'S PRO MATCHES</div>
+      <p class="muted" style="font-size:13px">
+        Live and upcoming Dota 2 &amp; CS2 pro matches with model picks.
+        Predictions use team Elo, recent form, and (for Dota) the current
+        roster's last-14-days winrates. Auto-refreshes every 5 minutes.
+        <span id="t-updated"></span>
+      </p>
+      <div class="spin" id="t-spin">loading…</div>
+      <div class="live-list" id="t-list"></div>
+    </div>
+  </section>
+
   <!-- ============================ DOTA ============================ -->
-  <section class="panel active" id="panel-dota">
+  <section class="panel" id="panel-dota">
     <div class="card">
       <div class="matchup">
         <div class="side radiant">

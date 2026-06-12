@@ -43,6 +43,53 @@ function showError(id, msg) {
   el.style.display = msg ? "block" : "none";
 }
 
+/* ================== TODAY ================== */
+function fmtTime(start, live) {
+  if (live) return '<span class="badge">LIVE</span>';
+  if (!start) return '<span class="badge time">TBD</span>';
+  const d = new Date(start + ":00Z");
+  const txt = d.toLocaleString([], { month: "short", day: "numeric",
+                                     hour: "2-digit", minute: "2-digit" });
+  return `<span class="badge time">${txt}</span>`;
+}
+
+async function loadToday() {
+  $("t-spin").style.display = "inline";
+  try {
+    const data = await api("/api/today");
+    $("t-updated").textContent = `Last update: ${data.updated}.`;
+    const list = $("t-list");
+    list.innerHTML = "";
+    if (!data.matches.length)
+      list.innerHTML = '<div class="item muted">No rated pro matches found right now.</div>';
+    for (const m of data.matches) {
+      const p = m.prob;
+      const favA = p >= 0.5;
+      const conf = Math.max(p, 1 - p);
+      const forms = (m.form_a !== undefined)
+        ? `<span class="muted" style="font-size:12px">form ${pct(m.form_a)} / ${pct(m.form_b)}</span>` : "";
+      const roster = (m.roster_a != null)
+        ? `<span class="muted" style="font-size:12px">roster 14d ${pct(m.roster_a)} / ${pct(m.roster_b)}</span>` : "";
+      list.insertAdjacentHTML("beforeend",
+        `<div class="item">
+           <span class="badge game ${m.game}">${m.game === "dota" ? "DOTA 2" : "CS2"}</span>
+           ${fmtTime(m.start, m.live)}
+           <span class="badge tier">${m.tier}</span>
+           <span><b class="${favA ? "pick" : ""}">${m.team_a}</b> vs
+                 <b class="${favA ? "" : "pick"}">${m.team_b}</b>
+                 <span class="muted">BO${m.bo || "?"}</span></span>
+           ${forms} ${roster}
+           <span class="pct">${favA ? m.team_a : m.team_b} ${pct(conf)}</span>
+         </div>`);
+    }
+  } catch (e) {
+    $("t-list").innerHTML = `<div class="item muted">${e.message}</div>`;
+  }
+  $("t-spin").style.display = "none";
+}
+loadToday();
+setInterval(loadToday, 5 * 60 * 1000);
+
 /* ================== DOTA ================== */
 const heroInputs = { r: [], d: [] };
 for (const side of ["r", "d"]) {

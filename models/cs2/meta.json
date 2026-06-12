@@ -1,0 +1,1 @@
+{"form_beta": 0.5, "eval": {"elo_logloss": 0.6596, "elo_acc": 0.6036, "form_logloss": 0.6588, "form_acc": 0.6075, "samples": 5760}}
