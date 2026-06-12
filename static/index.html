@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Match Oracle — esports match predictor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">MATCH ORACLE</div>
+    <div class="tagline">Dota 2 &amp; CS2 match predictions — Elo, form, drafts and map pools</div>
+  </header>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="dota">DOTA 2</button>
+    <button class="tab" data-tab="cs2">CS2</button>
+  </div>
+
+  <!-- ============================ DOTA ============================ -->
+  <section class="panel active" id="panel-dota">
+    <div class="card">
+      <div class="matchup">
+        <div class="side radiant">
+          <h3>RADIANT</h3>
+          <input type="text" id="d-rteam" list="dl-dota-teams" placeholder="Team name (optional)">
+          <div class="label">Draft (optional, all 5)</div>
+          <div class="hero-grid" id="d-rheroes"></div>
+        </div>
+        <div class="vs">VS</div>
+        <div class="side dire">
+          <h3>DIRE</h3>
+          <input type="text" id="d-dteam" list="dl-dota-teams" placeholder="Team name (optional)">
+          <div class="label">Draft (optional, all 5)</div>
+          <div class="hero-grid" id="d-dheroes"></div>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="grow">
+          <div class="label">Blend: team strength <span id="d-wlabel">65%</span> / draft <span id="d-wlabel2">35%</span></div>
+          <input type="range" id="d-weight" min="0" max="100" value="65">
+        </div>
+        <button class="btn" id="d-predict">PREDICT</button>
+      </div>
+      <div class="error" id="d-error"></div>
+    </div>
+
+    <div class="card result" id="d-result">
+      <div class="bar-names"><span id="d-name-a">Radiant</span><span id="d-name-b">Dire</span></div>
+      <div class="bar"><div class="a" id="d-bar-a"></div><div class="b" id="d-bar-b"></div></div>
+      <div class="fav" id="d-fav"></div>
+      <div class="breakdown" id="d-breakdown"></div>
+    </div>
+
+    <div class="card">
+      <div class="section-title">LIVE PRO GAMES</div>
+      <p class="muted" style="font-size:13px">Pulled from OpenDota; prediction blends Elo (when both teams are rated) with the draft model (once all 10 heroes are picked).</p>
+      <div class="controls">
+        <button class="btn ghost" id="d-live-btn">Load live games</button>
+        <span class="spin" id="d-live-spin">loading…</span>
+      </div>
+      <div class="live-list" id="d-live"></div>
+    </div>
+  </section>
+
+  <!-- ============================ CS2 ============================ -->
+  <section class="panel" id="panel-cs2">
+    <div class="card">
+      <div class="matchup">
+        <div class="side ct">
+          <h3>TEAM A</h3>
+          <input type="text" id="c-teama" list="dl-cs2-teams" placeholder="e.g. Natus Vincere">
+        </div>
+        <div class="vs">VS</div>
+        <div class="side t">
+          <h3>TEAM B</h3>
+          <input type="text" id="c-teamb" list="dl-cs2-teams" placeholder="e.g. Spirit">
+        </div>
+      </div>
+      <div class="label">Maps (optional — pick the veto)</div>
+      <div class="maps-grid" id="c-maps"></div>
+      <div class="controls">
+        <div>
+          <div class="label">Series</div>
+          <select id="c-bo">
+            <option value="1">Best of 1</option>
+            <option value="3" selected>Best of 3</option>
+            <option value="5">Best of 5</option>
+          </select>
+        </div>
+        <button class="btn" id="c-predict">PREDICT</button>
+      </div>
+      <div class="error" id="c-error"></div>
+    </div>
+
+    <div class="card result" id="c-result">
+      <div class="bar-names"><span id="c-name-a">Team A</span><span id="c-name-b">Team B</span></div>
+      <div class="bar cs"><div class="a" id="c-bar-a"></div><div class="b" id="c-bar-b"></div></div>
+      <div class="fav" id="c-fav"></div>
+      <div class="breakdown" id="c-breakdown"></div>
+      <div id="c-maps-table"></div>
+    </div>
+
+    <div class="card">
+      <div class="section-title">LIVE &amp; UPCOMING PRO MATCHES</div>
+      <p class="muted" style="font-size:13px">Pulled from bo3.gg; Elo prediction shown when both teams are rated.</p>
+      <div class="controls">
+        <button class="btn ghost" id="c-up-btn">Load matches</button>
+        <span class="spin" id="c-up-spin">loading…</span>
+      </div>
+      <div class="live-list" id="c-upcoming"></div>
+    </div>
+  </section>
+
+  <footer>Models: logistic regression on 15k high-rank drafts (Dota) · Elo over 8k pro matches + per-map stats (CS2).<br>
+  Probabilities, not certainties. Not betting advice.</footer>
+</div>
+
+<datalist id="dl-dota-teams"></datalist>
+<datalist id="dl-cs2-teams"></datalist>
+<datalist id="dl-heroes"></datalist>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2336 @@
+{
+ "9600141": {
+  "name": "Zero Tenacity",
+  "rating": 1581.4,
+  "games": 25,
+  "recent_winrate": 0.9
+ },
+ "7554697": {
+  "name": "Nigma Galaxy",
+  "rating": 1548.7,
+  "games": 8,
+  "recent_winrate": 0.75
+ },
+ "10001733": {
+  "name": "Hive",
+  "rating": 1428.4,
+  "games": 19,
+  "recent_winrate": 0.3
+ },
+ "10040864": {
+  "name": "Team Stels",
+  "rating": 1486.7,
+  "games": 3,
+  "recent_winrate": 0.333
+ },
+ "10135320": {
+  "name": "Ggvp",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9425776": {
+  "name": "Red Raiders",
+  "rating": 1562.6,
+  "games": 4,
+  "recent_winrate": 1.0
+ },
+ "10108233": {
+  "name": "ShIShUlI",
+  "rating": 1484.4,
+  "games": 11,
+  "recent_winrate": 0.4
+ },
+ "9138051": {
+  "name": "Dodge team",
+  "rating": 1486.8,
+  "games": 3,
+  "recent_winrate": 0.333
+ },
+ "9629413": {
+  "name": "Team Sherlock",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10115526": {
+  "name": "DiceRoll reborn",
+  "rating": 1515.3,
+  "games": 3,
+  "recent_winrate": 0.667
+ },
+ "10040534": {
+  "name": "Greyhound Team",
+  "rating": 1500.7,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "9872196": {
+  "name": "team oblivion",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10135309": {
+  "name": "VERY HIGH SKILL",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "8203841": {
+  "name": "DestroyItems",
+  "rating": 1547.3,
+  "games": 3,
+  "recent_winrate": 1.0
+ },
+ "10135325": {
+  "name": "\u0431\u0443\u0440\u043c\u0430\u043b\u0434\u0430",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9839631": {
+  "name": "Wrecking Crew ",
+  "rating": 1531.2,
+  "games": 4,
+  "recent_winrate": 0.75
+ },
+ "9627650": {
+  "name": "5vpotoke",
+  "rating": 1486.2,
+  "games": 3,
+  "recent_winrate": 0.333
+ },
+ "10135323": {
+  "name": "KPFU",
+  "rating": 1500.7,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "10061609": {
+  "name": "fp anti-mage",
+  "rating": 1484.7,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "7777322": {
+  "name": "Oshi hi teo Gaming",
+  "rating": 1504.0,
+  "games": 4,
+  "recent_winrate": 0.5
+ },
+ "8715395": {
+  "name": "Evil Masters",
+  "rating": 1484.7,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10129656": {
+  "name": "Two Move",
+  "rating": 1530.5,
+  "games": 2,
+  "recent_winrate": 1.0
+ },
+ "9691969": {
+  "name": "Team Nemesis",
+  "rating": 1593.7,
+  "games": 42,
+  "recent_winrate": 0.9
+ },
+ "2576071": {
+  "name": "Yellow Submarine",
+  "rating": 1533.3,
+  "games": 19,
+  "recent_winrate": 0.5
+ },
+ "9338413": {
+  "name": "MOUZ",
+  "rating": 1457.5,
+  "games": 13,
+  "recent_winrate": 0.4
+ },
+ "9397016": {
+  "name": "Elite Eclipse",
+  "rating": 1548.7,
+  "games": 47,
+  "recent_winrate": 0.5
+ },
+ "9995737": {
+  "name": "Eye Gaming",
+  "rating": 1451.0,
+  "games": 11,
+  "recent_winrate": 0.3
+ },
+ "8849833": {
+  "name": "VERTEX PACK",
+  "rating": 1392.8,
+  "games": 14,
+  "recent_winrate": 0.2
+ },
+ "8850016": {
+  "name": "FLYING FORTUNE",
+  "rating": 1429.4,
+  "games": 86,
+  "recent_winrate": 0.1
+ },
+ "9048057": {
+  "name": "Vitality Warriors",
+  "rating": 1540.1,
+  "games": 89,
+  "recent_winrate": 0.6
+ },
+ "8849850": {
+  "name": "HELLBEAR HEROES",
+  "rating": 1538.4,
+  "games": 85,
+  "recent_winrate": 0.6
+ },
+ "9005364": {
+  "name": "Night Vision",
+  "rating": 1442.2,
+  "games": 78,
+  "recent_winrate": 0.2
+ },
+ "9025669": {
+  "name": "CrimsonSky",
+  "rating": 1533.7,
+  "games": 88,
+  "recent_winrate": 0.4
+ },
+ "8849837": {
+  "name": "FALL VICTIMS",
+  "rating": 1437.6,
+  "games": 59,
+  "recent_winrate": 0.3
+ },
+ "8850015": {
+  "name": "DARKNESS GAMING",
+  "rating": 1552.4,
+  "games": 79,
+  "recent_winrate": 0.6
+ },
+ "10081680": {
+  "name": "GLYPH",
+  "rating": 1541.1,
+  "games": 52,
+  "recent_winrate": 0.5
+ },
+ "10129693": {
+  "name": "D Family",
+  "rating": 1459.4,
+  "games": 33,
+  "recent_winrate": 0.4
+ },
+ "2443375": {
+  "name": "Foxy gaming",
+  "rating": 1476.1,
+  "games": 136,
+  "recent_winrate": 0.4
+ },
+ "8629315": {
+  "name": "Wiser Warriors",
+  "rating": 1500.1,
+  "games": 150,
+  "recent_winrate": 0.5
+ },
+ "9878494": {
+  "name": "LV United",
+  "rating": 1469.1,
+  "games": 155,
+  "recent_winrate": 0.4
+ },
+ "9426115": {
+  "name": "Dark Rebellion",
+  "rating": 1509.5,
+  "games": 149,
+  "recent_winrate": 0.6
+ },
+ "9860197": {
+  "name": "Eye Gaming",
+  "rating": 1486.9,
+  "games": 3,
+  "recent_winrate": 0.333
+ },
+ "9729342": {
+  "name": "Elite Eclipse",
+  "rating": 1443.0,
+  "games": 24,
+  "recent_winrate": 0.3
+ },
+ "9098294": {
+  "name": "Carstensz Esports",
+  "rating": 1559.2,
+  "games": 61,
+  "recent_winrate": 0.6
+ },
+ "10102111": {
+  "name": "Satan666",
+  "rating": 1475.7,
+  "games": 13,
+  "recent_winrate": 0.5
+ },
+ "8629005": {
+  "name": "Flawless Goblins",
+  "rating": 1381.7,
+  "games": 48,
+  "recent_winrate": 0.4
+ },
+ "9768243": {
+  "name": "Night Force",
+  "rating": 1568.6,
+  "games": 148,
+  "recent_winrate": 0.8
+ },
+ "9564441": {
+  "name": "Eye Gaming",
+  "rating": 1556.5,
+  "games": 17,
+  "recent_winrate": 0.6
+ },
+ "9767998": {
+  "name": "Nova Pulse",
+  "rating": 1472.7,
+  "games": 133,
+  "recent_winrate": 0.4
+ },
+ "9425656": {
+  "name": "LSG",
+  "rating": 1514.0,
+  "games": 144,
+  "recent_winrate": 0.6
+ },
+ "10115965": {
+  "name": "BloodyRose ",
+  "rating": 1499.1,
+  "games": 6,
+  "recent_winrate": 0.5
+ },
+ "9636142": {
+  "name": "Ghost Sheep",
+  "rating": 1560.7,
+  "games": 9,
+  "recent_winrate": 0.778
+ },
+ "9768002": {
+  "name": "Lunar Vibes",
+  "rating": 1601.6,
+  "games": 145,
+  "recent_winrate": 0.6
+ },
+ "9814269": {
+  "name": "Riftwalkers",
+  "rating": 1495.4,
+  "games": 151,
+  "recent_winrate": 0.4
+ },
+ "9828897": {
+  "name": "REKONIX",
+  "rating": 1566.2,
+  "games": 45,
+  "recent_winrate": 0.8
+ },
+ "8831040": {
+  "name": "Ghost Sheep",
+  "rating": 1512.2,
+  "games": 87,
+  "recent_winrate": 0.2
+ },
+ "10108685": {
+  "name": "WinteR Squadron ",
+  "rating": 1535.9,
+  "games": 8,
+  "recent_winrate": 0.625
+ },
+ "10047709": {
+  "name": "Ilbirs Esports",
+  "rating": 1413.7,
+  "games": 13,
+  "recent_winrate": 0.2
+ },
+ "9844598": {
+  "name": "La Passion",
+  "rating": 1405.0,
+  "games": 9,
+  "recent_winrate": 0.111
+ },
+ "9729767": {
+  "name": "BloodyRose",
+  "rating": 1520.0,
+  "games": 7,
+  "recent_winrate": 0.571
+ },
+ "5014799": {
+  "name": "Nemiga Gaming",
+  "rating": 1450.9,
+  "games": 8,
+  "recent_winrate": 0.25
+ },
+ "9255039": {
+  "name": "enjoy",
+  "rating": 1485.9,
+  "games": 30,
+  "recent_winrate": 0.3
+ },
+ "10020555": {
+  "name": "PlayTime",
+  "rating": 1529.9,
+  "games": 45,
+  "recent_winrate": 0.5
+ },
+ "55": {
+  "name": "_PowerRangers",
+  "rating": 1627.2,
+  "games": 23,
+  "recent_winrate": 0.8
+ },
+ "9895247": {
+  "name": "Rune Eaters",
+  "rating": 1415.7,
+  "games": 13,
+  "recent_winrate": 0.2
+ },
+ "9729351": {
+  "name": "Dominion",
+  "rating": 1506.6,
+  "games": 21,
+  "recent_winrate": 0.5
+ },
+ "9677506": {
+  "name": "Shinigami Gaming",
+  "rating": 1394.7,
+  "games": 15,
+  "recent_winrate": 0.1
+ },
+ "9773195": {
+  "name": "Shinigami Gaming",
+  "rating": 1460.6,
+  "games": 7,
+  "recent_winrate": 0.286
+ },
+ "10135834": {
+  "name": "TEAM GRIND",
+  "rating": 1581.3,
+  "games": 36,
+  "recent_winrate": 0.4
+ },
+ "9828921": {
+  "name": "Air Defence",
+  "rating": 1334.1,
+  "games": 64,
+  "recent_winrate": 0.3
+ },
+ "9593609": {
+  "name": "Nethercore",
+  "rating": 1630.5,
+  "games": 137,
+  "recent_winrate": 0.7
+ },
+ "10116138": {
+  "name": "5 silly mice",
+  "rating": 1370.7,
+  "games": 14,
+  "recent_winrate": 0.1
+ },
+ "9530716": {
+  "name": "Air Defence",
+  "rating": 1455.2,
+  "games": 42,
+  "recent_winrate": 0.5
+ },
+ "9928636": {
+  "name": "Team Lynx",
+  "rating": 1484.5,
+  "games": 27,
+  "recent_winrate": 0.4
+ },
+ "10136133": {
+  "name": "Two Move",
+  "rating": 1639.8,
+  "games": 22,
+  "recent_winrate": 0.7
+ },
+ "9948492": {
+  "name": "Elite Eclipse",
+  "rating": 1499.8,
+  "games": 4,
+  "recent_winrate": 0.5
+ },
+ "9303383": {
+  "name": "L1GA TEAM",
+  "rating": 1439.2,
+  "games": 12,
+  "recent_winrate": 0.3
+ },
+ "7917893": {
+  "name": "InterActive Philippines",
+  "rating": 1420.3,
+  "games": 10,
+  "recent_winrate": 0.2
+ },
+ "10019843": {
+  "name": "Inner Circle x Insanity",
+  "rating": 1526.3,
+  "games": 17,
+  "recent_winrate": 0.5
+ },
+ "10122761": {
+  "name": "Kiba Arms",
+  "rating": 1476.8,
+  "games": 14,
+  "recent_winrate": 0.4
+ },
+ "8957652": {
+  "name": "Kiba Arms",
+  "rating": 1461.0,
+  "games": 13,
+  "recent_winrate": 0.5
+ },
+ "9563873": {
+  "name": "Elite Eclipse",
+  "rating": 1510.4,
+  "games": 19,
+  "recent_winrate": 0.5
+ },
+ "7299465": {
+  "name": "MODUS",
+  "rating": 1484.2,
+  "games": 20,
+  "recent_winrate": 0.4
+ },
+ "10121883": {
+  "name": "Kiba Arms",
+  "rating": 1456.3,
+  "games": 25,
+  "recent_winrate": 0.4
+ },
+ "9718665": {
+  "name": "Eye Gaming",
+  "rating": 1463.2,
+  "games": 27,
+  "recent_winrate": 0.4
+ },
+ "10102110": {
+  "name": "Satan666",
+  "rating": 1435.4,
+  "games": 14,
+  "recent_winrate": 0.4
+ },
+ "9691942": {
+  "name": "Nethercore",
+  "rating": 1588.4,
+  "games": 17,
+  "recent_winrate": 0.8
+ },
+ "9729268": {
+  "name": "Teiko",
+  "rating": 1583.5,
+  "games": 60,
+  "recent_winrate": 0.5
+ },
+ "9906210": {
+  "name": "Teiko",
+  "rating": 1576.0,
+  "games": 24,
+  "recent_winrate": 0.6
+ },
+ "8291895": {
+  "name": "Tundra Esports",
+  "rating": 1511.5,
+  "games": 26,
+  "recent_winrate": 0.6
+ },
+ "9572001": {
+  "name": "PARIVISION",
+  "rating": 1674.8,
+  "games": 43,
+  "recent_winrate": 0.7
+ },
+ "10129133": {
+  "name": "Savage Wolves",
+  "rating": 1452.5,
+  "games": 18,
+  "recent_winrate": 0.3
+ },
+ "10136357": {
+  "name": "Nigma Galaxy ",
+  "rating": 1573.3,
+  "games": 28,
+  "recent_winrate": 0.8
+ },
+ "10137060": {
+  "name": "Flame Junior",
+  "rating": 1440.5,
+  "games": 8,
+  "recent_winrate": 0.125
+ },
+ "9989379": {
+  "name": "kal team",
+  "rating": 1441.5,
+  "games": 6,
+  "recent_winrate": 0.167
+ },
+ "10060924": {
+  "name": "team scorpions",
+  "rating": 1468.7,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "1086268": {
+  "name": "pro daha",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10102043": {
+  "name": "wantedbanka",
+  "rating": 1516.0,
+  "games": 3,
+  "recent_winrate": 0.667
+ },
+ "9829263": {
+  "name": "5Prisoners",
+  "rating": 1469.4,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "10116588": {
+  "name": "p2hi",
+  "rating": 1468.7,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "8415816": {
+  "name": " Team HaliFFat",
+  "rating": 1499.3,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "6410706": {
+  "name": "STARIY TINKER X2",
+  "rating": 1453.4,
+  "games": 3,
+  "recent_winrate": 0.0
+ },
+ "10143592": {
+  "name": "OLEGSIDORKIN",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "10143574": {
+  "name": "peRsona team",
+  "rating": 1484.0,
+  "games": 5,
+  "recent_winrate": 0.4
+ },
+ "9948190": {
+  "name": "cucurela",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10108205": {
+  "name": "VMYASO TEAM",
+  "rating": 1535.5,
+  "games": 4,
+  "recent_winrate": 0.75
+ },
+ "10143601": {
+  "name": "erecsia",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9054352": {
+  "name": "Fortnite",
+  "rating": 1603.0,
+  "games": 7,
+  "recent_winrate": 1.0
+ },
+ "9486230": {
+  "name": "command",
+  "rating": 1480.8,
+  "games": 3,
+  "recent_winrate": 0.333
+ },
+ "9988242": {
+  "name": "24 \u042d\u041e-2 \u0410\u041f\u0422 FAMILY ",
+  "rating": 1484.7,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10143743": {
+  "name": "Shark Squad",
+  "rating": 1498.0,
+  "games": 14,
+  "recent_winrate": 0.4
+ },
+ "10143761": {
+  "name": "Pandawa 5",
+  "rating": 1426.3,
+  "games": 16,
+  "recent_winrate": 0.2
+ },
+ "10143784": {
+  "name": "Kiba Arms",
+  "rating": 1493.2,
+  "games": 5,
+  "recent_winrate": 0.4
+ },
+ "10143824": {
+  "name": "Kiba Arms",
+  "rating": 1495.6,
+  "games": 6,
+  "recent_winrate": 0.5
+ },
+ "9878408": {
+  "name": "Elite Eclipse",
+  "rating": 1484.3,
+  "games": 17,
+  "recent_winrate": 0.5
+ },
+ "9729267": {
+  "name": "Teiko",
+  "rating": 1527.9,
+  "games": 2,
+  "recent_winrate": 1.0
+ },
+ "10122651": {
+  "name": "Dominion",
+  "rating": 1517.7,
+  "games": 5,
+  "recent_winrate": 0.6
+ },
+ "10007804": {
+  "name": "Eye Gaming",
+  "rating": 1587.0,
+  "games": 19,
+  "recent_winrate": 0.7
+ },
+ "8957156": {
+  "name": "Silent killer",
+  "rating": 1565.8,
+  "games": 69,
+  "recent_winrate": 0.7
+ },
+ "10116131": {
+  "name": "Elite Eclipse",
+  "rating": 1498.9,
+  "games": 4,
+  "recent_winrate": 0.5
+ },
+ "9724428": {
+  "name": "Shinigami Gaming",
+  "rating": 1534.8,
+  "games": 21,
+  "recent_winrate": 0.4
+ },
+ "9895818": {
+  "name": "Eye Gaming",
+  "rating": 1488.3,
+  "games": 7,
+  "recent_winrate": 0.429
+ },
+ "9895392": {
+  "name": "Virtus.pro",
+  "rating": 1435.7,
+  "games": 20,
+  "recent_winrate": 0.3
+ },
+ "9247354": {
+  "name": "Team Falcons",
+  "rating": 1585.6,
+  "games": 44,
+  "recent_winrate": 0.3
+ },
+ "9964962": {
+  "name": "GamerLegion",
+  "rating": 1520.3,
+  "games": 22,
+  "recent_winrate": 0.8
+ },
+ "10144195": {
+  "name": "ex-HEROIC",
+  "rating": 1371.9,
+  "games": 14,
+  "recent_winrate": 0.0
+ },
+ "726228": {
+  "name": "Vici Gaming",
+  "rating": 1453.0,
+  "games": 19,
+  "recent_winrate": 0.4
+ },
+ "7119388": {
+  "name": "Team Spirit",
+  "rating": 1550.5,
+  "games": 41,
+  "recent_winrate": 0.5
+ },
+ "9467224": {
+  "name": "Aurora Gaming",
+  "rating": 1602.5,
+  "games": 58,
+  "recent_winrate": 0.5
+ },
+ "2163": {
+  "name": "Team Liquid",
+  "rating": 1477.6,
+  "games": 40,
+  "recent_winrate": 0.2
+ },
+ "8255888": {
+  "name": "BB",
+  "rating": 1602.0,
+  "games": 44,
+  "recent_winrate": 0.6
+ },
+ "36": {
+  "name": "Natus Vincere",
+  "rating": 1560.3,
+  "games": 33,
+  "recent_winrate": 0.6
+ },
+ "8261500": {
+  "name": "Xtreme Gaming",
+  "rating": 1431.7,
+  "games": 34,
+  "recent_winrate": 0.3
+ },
+ "9781824": {
+  "name": "PSG.WINGS",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "9939448": {
+  "name": "\u91ce\u72d7",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10020691": {
+  "name": "Shinigami Gaming",
+  "rating": 1476.8,
+  "games": 4,
+  "recent_winrate": 0.25
+ },
+ "9885310": {
+  "name": "Roar",
+  "rating": 1518.9,
+  "games": 22,
+  "recent_winrate": 0.4
+ },
+ "9564888": {
+  "name": "Dominion",
+  "rating": 1590.3,
+  "games": 9,
+  "recent_winrate": 0.889
+ },
+ "10144667": {
+  "name": "Velocity Viking",
+  "rating": 1584.8,
+  "games": 24,
+  "recent_winrate": 0.6
+ },
+ "10144754": {
+  "name": "Air Defence",
+  "rating": 1486.6,
+  "games": 12,
+  "recent_winrate": 0.5
+ },
+ "9724426": {
+  "name": "Shinigami Gaming",
+  "rating": 1507.6,
+  "games": 5,
+  "recent_winrate": 0.6
+ },
+ "9622426": {
+  "name": "Dominion",
+  "rating": 1544.8,
+  "games": 9,
+  "recent_winrate": 0.667
+ },
+ "9461271": {
+  "name": "Elite Eclipse",
+  "rating": 1468.1,
+  "games": 10,
+  "recent_winrate": 0.3
+ },
+ "9886115": {
+  "name": "Shinigami Gaming",
+  "rating": 1495.2,
+  "games": 4,
+  "recent_winrate": 0.5
+ },
+ "64739": {
+  "name": "See you tomorrow",
+  "rating": 1468.7,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "9957487": {
+  "name": "\u4e00\u89c9\u9192\u6765\u5168\u4e16\u754cDOTA\u6c34\u5e73\u4e0b\u964d1000\u500d",
+  "rating": 1501.5,
+  "games": 4,
+  "recent_winrate": 0.5
+ },
+ "9861266": {
+  "name": "\u8f6f\u67ff\u5b50",
+  "rating": 1502.8,
+  "games": 4,
+  "recent_winrate": 0.5
+ },
+ "10144963": {
+  "name": "\u6211\u5f88\u5f3a",
+  "rating": 1466.4,
+  "games": 24,
+  "recent_winrate": 0.3
+ },
+ "9965520": {
+  "name": "\u5c0f\u670b\u53cb",
+  "rating": 1498.6,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "10060977": {
+  "name": "Cinqueblinks",
+  "rating": 1246.9,
+  "games": 71,
+  "recent_winrate": 0.2
+ },
+ "9556121": {
+  "name": "Team Cat",
+  "rating": 1496.7,
+  "games": 6,
+  "recent_winrate": 0.5
+ },
+ "9239282": {
+  "name": "ss ",
+  "rating": 1468.7,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "10149524": {
+  "name": "Teiko",
+  "rating": 1489.2,
+  "games": 3,
+  "recent_winrate": 0.333
+ },
+ "10039783": {
+  "name": "Raidd Boss",
+  "rating": 1497.3,
+  "games": 4,
+  "recent_winrate": 0.5
+ },
+ "2647338": {
+  "name": "MightyGods",
+  "rating": 1503.8,
+  "games": 4,
+  "recent_winrate": 0.5
+ },
+ "9717829": {
+  "name": "Dominion",
+  "rating": 1462.1,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "10145429": {
+  "name": "The Last Titan",
+  "rating": 1511.3,
+  "games": 93,
+  "recent_winrate": 0.4
+ },
+ "10047415": {
+  "name": "Elite Eclipse",
+  "rating": 1530.8,
+  "games": 7,
+  "recent_winrate": 0.571
+ },
+ "9730490": {
+  "name": "Dominion",
+  "rating": 1503.9,
+  "games": 4,
+  "recent_winrate": 0.5
+ },
+ "9367049": {
+  "name": "\u54ea\u90fd\u901a",
+  "rating": 1516.7,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "10033493": {
+  "name": "The kitten club",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "9530890": {
+  "name": "\u0421\u043e\u0441\u0443 \u0447\u043b\u0435\u043d\u044b",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9409580": {
+  "name": "james&jeremy",
+  "rating": 1516.1,
+  "games": 3,
+  "recent_winrate": 0.667
+ },
+ "10137577": {
+  "name": "Bibinto Squad",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "2232219": {
+  "name": "RememberFooori",
+  "rating": 1563.9,
+  "games": 4,
+  "recent_winrate": 1.0
+ },
+ "10137314": {
+  "name": "Superiority class",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10122742": {
+  "name": "BLACK_TERIC",
+  "rating": 1500.0,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "9980793": {
+  "name": "\u83b2\u9648\u8bc0",
+  "rating": 1490.5,
+  "games": 13,
+  "recent_winrate": 0.5
+ },
+ "10116410": {
+  "name": "Prodigy",
+  "rating": 1531.3,
+  "games": 2,
+  "recent_winrate": 1.0
+ },
+ "9906039": {
+  "name": "Detsvenikki",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "8405857": {
+  "name": "4ybriki",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "9938134": {
+  "name": "Mellstroy Team",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9896031": {
+  "name": "Team Lotus",
+  "rating": 1515.3,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "2393994": {
+  "name": "Bigbia",
+  "rating": 1516.7,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "9729113": {
+  "name": "Team A",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "10008546": {
+  "name": "Team SuperNova",
+  "rating": 1471.6,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "9554331": {
+  "name": "Jetpack Team",
+  "rating": 1516.0,
+  "games": 3,
+  "recent_winrate": 0.667
+ },
+ "10047486": {
+  "name": "Dan+4",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10150388": {
+  "name": "\u4e5d\u5dde\u5fe0\u8bda",
+  "rating": 1590.2,
+  "games": 30,
+  "recent_winrate": 0.6
+ },
+ "10144936": {
+  "name": "\u8f6f\u67ff\u5b50\u4eba\u8eab\u610f\u5916\u9971\u9669",
+  "rating": 1706.0,
+  "games": 35,
+  "recent_winrate": 0.8
+ },
+ "9929984": {
+  "name": "Komariki prime",
+  "rating": 1484.7,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "581153": {
+  "name": "Y2K ",
+  "rating": 1416.1,
+  "games": 6,
+  "recent_winrate": 0.0
+ },
+ "2885851": {
+  "name": "GIOR DOTA",
+  "rating": 1533.3,
+  "games": 6,
+  "recent_winrate": 0.667
+ },
+ "9820028": {
+  "name": "Los Jinetes",
+  "rating": 1469.5,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "9988580": {
+  "name": "OwNing ProS DaiLy",
+  "rating": 1584.5,
+  "games": 6,
+  "recent_winrate": 1.0
+ },
+ "9813102": {
+  "name": "Nethercore",
+  "rating": 1506.1,
+  "games": 9,
+  "recent_winrate": 0.556
+ },
+ "10144938": {
+  "name": "\u86cb\u4ed4\u6d3e\u5bf9",
+  "rating": 1486.2,
+  "games": 3,
+  "recent_winrate": 0.333
+ },
+ "10144933": {
+  "name": "12.6\u4e2a\u60a0\u8fdc\u706b\u661f\u5c0f\u50bb\u86cb",
+  "rating": 1504.3,
+  "games": 25,
+  "recent_winrate": 0.3
+ },
+ "10150644": {
+  "name": "\u6c64\u81e3\u4e00\u54c1",
+  "rating": 1421.2,
+  "games": 18,
+  "recent_winrate": 0.4
+ },
+ "9580444": {
+  "name": "PSG.LGD",
+  "rating": 1423.4,
+  "games": 20,
+  "recent_winrate": 0.4
+ },
+ "9731167": {
+  "name": "Team Stray",
+  "rating": 1492.8,
+  "games": 17,
+  "recent_winrate": 0.4
+ },
+ "9705442": {
+  "name": "Team NS",
+  "rating": 1487.1,
+  "games": 7,
+  "recent_winrate": 0.429
+ },
+ "9731156": {
+  "name": "Team TpaBoMaH",
+  "rating": 1428.1,
+  "games": 7,
+  "recent_winrate": 0.143
+ },
+ "9705469": {
+  "name": "Team By_Owl",
+  "rating": 1523.7,
+  "games": 14,
+  "recent_winrate": 0.4
+ },
+ "9705439": {
+  "name": "Team Miposhka",
+  "rating": 1478.3,
+  "games": 15,
+  "recent_winrate": 0.3
+ },
+ "9743822": {
+  "name": "Teiko",
+  "rating": 1523.1,
+  "games": 3,
+  "recent_winrate": 0.667
+ },
+ "9684245": {
+  "name": "Shinigami Gaming",
+  "rating": 1533.2,
+  "games": 10,
+  "recent_winrate": 0.6
+ },
+ "10061030": {
+  "name": "Nethercore",
+  "rating": 1485.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10014708": {
+  "name": "Eye Gaming",
+  "rating": 1478.5,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "10150413": {
+  "name": "Tundra Esports",
+  "rating": 1444.3,
+  "games": 24,
+  "recent_winrate": 0.3
+ },
+ "10150345": {
+  "name": "Team Recrent",
+  "rating": 1541.7,
+  "games": 16,
+  "recent_winrate": 0.6
+ },
+ "10144976": {
+  "name": "\u6bd2\u7206\u866b\u5b75\u5316\u6c60",
+  "rating": 1363.0,
+  "games": 11,
+  "recent_winrate": 0.0
+ },
+ "10144969": {
+  "name": "\u5144\u5f1fDOTA",
+  "rating": 1462.8,
+  "games": 20,
+  "recent_winrate": 0.4
+ },
+ "9240401": {
+  "name": "Mango",
+  "rating": 1518.2,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "9705464": {
+  "name": "Team Solo",
+  "rating": 1581.1,
+  "games": 26,
+  "recent_winrate": 0.7
+ },
+ "9705453": {
+  "name": "Team Nix",
+  "rating": 1467.2,
+  "games": 14,
+  "recent_winrate": 0.4
+ },
+ "9482420": {
+  "name": "Eye Gaming",
+  "rating": 1545.2,
+  "games": 7,
+  "recent_winrate": 0.571
+ },
+ "9366802": {
+  "name": "\u8d85\u8010\u78e8",
+  "rating": 1465.0,
+  "games": 18,
+  "recent_winrate": 0.6
+ },
+ "9628678": {
+  "name": "Teiko",
+  "rating": 1576.4,
+  "games": 10,
+  "recent_winrate": 0.8
+ },
+ "10151159": {
+  "name": "\u6cd5\u5f0f\u53ef\u9882\u86cb\u631e",
+  "rating": 1628.6,
+  "games": 20,
+  "recent_winrate": 0.6
+ },
+ "10150354": {
+  "name": "\u4f60\u4e5f\u60f3\u559d\u9152\u5417",
+  "rating": 1486.7,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10151331": {
+  "name": "Kiba Arms",
+  "rating": 1471.6,
+  "games": 7,
+  "recent_winrate": 0.429
+ },
+ "10151030": {
+  "name": "\u6d77\u5357\u6c34\u679c\u5927\u4ea8",
+  "rating": 1569.3,
+  "games": 15,
+  "recent_winrate": 0.7
+ },
+ "9467025": {
+  "name": "Dominion",
+  "rating": 1535.2,
+  "games": 4,
+  "recent_winrate": 0.75
+ },
+ "9493513": {
+  "name": "Shinigami Gaming",
+  "rating": 1516.0,
+  "games": 6,
+  "recent_winrate": 0.5
+ },
+ "10089085": {
+  "name": "Rangoon",
+  "rating": 1573.0,
+  "games": 5,
+  "recent_winrate": 1.0
+ },
+ "8774628": {
+  "name": "Pepegas",
+  "rating": 1469.5,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "10150707": {
+  "name": "\u86cb\u4ed4\u6d3e\u5bf9",
+  "rating": 1445.1,
+  "games": 14,
+  "recent_winrate": 0.2
+ },
+ "9088071": {
+  "name": "Eye Gaming ",
+  "rating": 1533.7,
+  "games": 2,
+  "recent_winrate": 1.0
+ },
+ "9850400": {
+  "name": "Teiko",
+  "rating": 1441.0,
+  "games": 4,
+  "recent_winrate": 0.0
+ },
+ "10151952": {
+  "name": "\u4f60\u4e5f\u60f3\u559d\u9152\u5417",
+  "rating": 1450.1,
+  "games": 7,
+  "recent_winrate": 0.286
+ },
+ "9866035": {
+  "name": "The Bros",
+  "rating": 1503.5,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "10150530": {
+  "name": "EARTH GAMING",
+  "rating": 1527.9,
+  "games": 2,
+  "recent_winrate": 1.0
+ },
+ "9449429": {
+  "name": "Team Ganjubas Reborn",
+  "rating": 1531.1,
+  "games": 4,
+  "recent_winrate": 0.75
+ },
+ "10156895": {
+  "name": "VETEMENTS",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9964991": {
+  "name": "Googol Gaming",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "8638867": {
+  "name": "Easy Gaming",
+  "rating": 1548.3,
+  "games": 5,
+  "recent_winrate": 0.8
+ },
+ "9148992": {
+  "name": "\u0423\u0417\u041d\u0418\u041a\u0418 \u0414\u0416\u041e\u041a\u0415\u0420\u0413\u0415",
+  "rating": 1541.4,
+  "games": 7,
+  "recent_winrate": 0.714
+ },
+ "2470971": {
+  "name": "KAKASHKIBOY",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "9904489": {
+  "name": "Gazm9s",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10156935": {
+  "name": "Cinqueblinks",
+  "rating": 1499.9,
+  "games": 3,
+  "recent_winrate": 0.667
+ },
+ "1682387": {
+  "name": "Hawks Team",
+  "rating": 1484.8,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9974349": {
+  "name": "\u041c\u043e\u043f\u0441\u044f\u0440\u043a\u0438",
+  "rating": 1484.7,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10157003": {
+  "name": "Pokolenie 4ydec",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9949210": {
+  "name": "loodowolfs",
+  "rating": 1601.4,
+  "games": 9,
+  "recent_winrate": 0.889
+ },
+ "8623207": {
+  "name": "AMF.wbt",
+  "rating": 1484.1,
+  "games": 3,
+  "recent_winrate": 0.333
+ },
+ "8850197": {
+  "name": "\u0421\u0418\u0413\u0410\u0415\u0412\u0421\u041a\u0418\u0415 \u041c\u0423\u0416\u0418\u041a\u0418",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "7236452": {
+  "name": "TeamDeadInside",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "8572901": {
+  "name": "\u0432\u0430\u0446\u0430\u0443 \u043d\u0438\u043c\u0430",
+  "rating": 1499.3,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "8621525": {
+  "name": "barsa",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9957513": {
+  "name": "Ballas",
+  "rating": 1523.9,
+  "games": 8,
+  "recent_winrate": 0.625
+ },
+ "9564280": {
+  "name": "Dominion",
+  "rating": 1521.3,
+  "games": 7,
+  "recent_winrate": 0.571
+ },
+ "9938992": {
+  "name": "Kotyatki",
+  "rating": 1501.9,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "9948273": {
+  "name": "\u041c\u044f\u0441\u043d\u044b\u0435 \u043a\u043e\u043b\u0431\u0430\u0441\u043a\u0438",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "7217544": {
+  "name": "CHIPAP",
+  "rating": 1485.5,
+  "games": 3,
+  "recent_winrate": 0.333
+ },
+ "9897031": {
+  "name": "team popov+4",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10129317": {
+  "name": "Roflan Buldiga ",
+  "rating": 1493.7,
+  "games": 7,
+  "recent_winrate": 0.429
+ },
+ "10157006": {
+  "name": "wb farm pattern",
+  "rating": 1535.4,
+  "games": 8,
+  "recent_winrate": 0.625
+ },
+ "10157038": {
+  "name": "AK-47",
+  "rating": 1470.9,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "10157007": {
+  "name": "roflstack",
+  "rating": 1500.0,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "7155747": {
+  "name": "Old Resort",
+  "rating": 1441.6,
+  "games": 4,
+  "recent_winrate": 0.0
+ },
+ "2114225": {
+  "name": "KINGSURF",
+  "rating": 1478.2,
+  "games": 5,
+  "recent_winrate": 0.4
+ },
+ "9545354": {
+  "name": "Shinigami Gaming ",
+  "rating": 1535.1,
+  "games": 2,
+  "recent_winrate": 1.0
+ },
+ "9488152": {
+  "name": "stek deal",
+  "rating": 1528.9,
+  "games": 2,
+  "recent_winrate": 1.0
+ },
+ "9824702": {
+  "name": "PARIVISION",
+  "rating": 1582.9,
+  "games": 11,
+  "recent_winrate": 0.7
+ },
+ "2586976": {
+  "name": "OG",
+  "rating": 1431.4,
+  "games": 13,
+  "recent_winrate": 0.3
+ },
+ "10150538": {
+  "name": "LGD Gaming",
+  "rating": 1629.8,
+  "games": 32,
+  "recent_winrate": 0.5
+ },
+ "9823272": {
+  "name": "Team Yandex",
+  "rating": 1674.8,
+  "games": 25,
+  "recent_winrate": 0.7
+ },
+ "8464190": {
+  "name": "lee lr",
+  "rating": 1470.1,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "10157319": {
+  "name": "Shark Squad",
+  "rating": 1517.9,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "10144212": {
+  "name": "Bot 5 yout",
+  "rating": 1489.4,
+  "games": 7,
+  "recent_winrate": 0.429
+ },
+ "9337762": {
+  "name": "gway toe ",
+  "rating": 1468.7,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "10144738": {
+  "name": "\u8d85\u8010\u78e8",
+  "rating": 1521.0,
+  "games": 5,
+  "recent_winrate": 0.6
+ },
+ "9672414": {
+  "name": "ATC",
+  "rating": 1477.7,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10144217": {
+  "name": "Asia Spirit",
+  "rating": 1480.2,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10144697": {
+  "name": "Ivory",
+  "rating": 1515.7,
+  "games": 7,
+  "recent_winrate": 0.571
+ },
+ "2108395": {
+  "name": "TNC Predator",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10144695": {
+  "name": "Mentality Monsters",
+  "rating": 1511.1,
+  "games": 10,
+  "recent_winrate": 0.6
+ },
+ "10150500": {
+  "name": "Six Cats",
+  "rating": 1484.7,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9861098": {
+  "name": "Sagonovsi",
+  "rating": 1484.7,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10129305": {
+  "name": "Kundalini",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "3892751": {
+  "name": "Stoges of deth",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9766265": {
+  "name": "Team Lipstick",
+  "rating": 1499.3,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "8376366": {
+  "name": "RAINBOW TIGERS",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9866162": {
+  "name": "Sky Forge",
+  "rating": 1483.9,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10150876": {
+  "name": "stable mental state",
+  "rating": 1482.1,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10096172": {
+  "name": "Shizageddon",
+  "rating": 1516.7,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "10157892": {
+  "name": "FTL Team",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9781592": {
+  "name": "Golden Retrievers",
+  "rating": 1499.3,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "10145416": {
+  "name": "Team G",
+  "rating": 1493.7,
+  "games": 9,
+  "recent_winrate": 0.556
+ },
+ "9872558": {
+  "name": "VP.Prodigy",
+  "rating": 1555.4,
+  "games": 11,
+  "recent_winrate": 0.7
+ },
+ "10143624": {
+  "name": "Zolak Gaming",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "8419968": {
+  "name": "Korkino Lions",
+  "rating": 1481.2,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10101793": {
+  "name": "BALU TEAM",
+  "rating": 1389.6,
+  "games": 17,
+  "recent_winrate": 0.2
+ },
+ "9965097": {
+  "name": "\u8c22\u94a6\u5dde\u4ee3\u8868\u961f",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10094876": {
+  "name": "\u5730\u72f1\u5f52\u6765",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "10040639": {
+  "name": "Ember Enjoyers",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9798986": {
+  "name": "Tt Game",
+  "rating": 1484.1,
+  "games": 3,
+  "recent_winrate": 0.333
+ },
+ "9799036": {
+  "name": "TeamDk",
+  "rating": 1507.4,
+  "games": 9,
+  "recent_winrate": 0.556
+ },
+ "9948957": {
+  "name": "LA RESIS",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10122515": {
+  "name": "The House Esports",
+  "rating": 1499.3,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "10150414": {
+  "name": "UF Esports",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10158067": {
+  "name": "Team Cangreburger",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9640559": {
+  "name": "Chincha Players",
+  "rating": 1499.3,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "10144722": {
+  "name": "IGNITE",
+  "rating": 1470.6,
+  "games": 9,
+  "recent_winrate": 0.444
+ },
+ "10158090": {
+  "name": "Tailung Mafia",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "8571354": {
+  "name": "Anvorguesa",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "8337978": {
+  "name": "Sad BoyS",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "10095819": {
+  "name": "Los Waskas",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "6765751": {
+  "name": "Belial Gaming",
+  "rating": 1479.9,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "8971308": {
+  "name": "x5 Gaming",
+  "rating": 1484.7,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10150267": {
+  "name": "Hokori",
+  "rating": 1518.9,
+  "games": 14,
+  "recent_winrate": 0.5
+ },
+ "9776093": {
+  "name": "TUVIEJACACHERA",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10108655": {
+  "name": "Amaru Gaming",
+  "rating": 1515.9,
+  "games": 10,
+  "recent_winrate": 0.6
+ },
+ "10027376": {
+  "name": "NEW GROWTH",
+  "rating": 1478.6,
+  "games": 3,
+  "recent_winrate": 0.333
+ },
+ "8970060": {
+  "name": "Moonwalkers",
+  "rating": 1567.6,
+  "games": 25,
+  "recent_winrate": 0.7
+ },
+ "10137663": {
+  "name": "Korba",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9981569": {
+  "name": "All Good",
+  "rating": 1466.1,
+  "games": 6,
+  "recent_winrate": 0.333
+ },
+ "9492680": {
+  "name": "Germans Dorfers",
+  "rating": 1514.7,
+  "games": 3,
+  "recent_winrate": 0.667
+ },
+ "9546449": {
+  "name": "Yangon Galacticos",
+  "rating": 1470.7,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "10150610": {
+  "name": "Flame Esports",
+  "rating": 1513.4,
+  "games": 9,
+  "recent_winrate": 0.556
+ },
+ "9819302": {
+  "name": "unknow",
+  "rating": 1454.2,
+  "games": 3,
+  "recent_winrate": 0.0
+ },
+ "9547052": {
+  "name": "F9",
+  "rating": 1481.5,
+  "games": 5,
+  "recent_winrate": 0.4
+ },
+ "4006794": {
+  "name": "Black Crows",
+  "rating": 1469.5,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "10158718": {
+  "name": "Team Slayers",
+  "rating": 1530.5,
+  "games": 2,
+  "recent_winrate": 1.0
+ },
+ "10158121": {
+  "name": "KRD",
+  "rating": 1470.9,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "9895350": {
+  "name": "Perrito Panzon",
+  "rating": 1484.7,
+  "games": 3,
+  "recent_winrate": 0.333
+ },
+ "9964674": {
+  "name": "Dominion",
+  "rating": 1460.5,
+  "games": 5,
+  "recent_winrate": 0.2
+ },
+ "10150633": {
+  "name": "Pipsqueak + 4",
+  "rating": 1592.2,
+  "games": 10,
+  "recent_winrate": 0.8
+ },
+ "10163403": {
+  "name": "dust 2 ",
+  "rating": 1498.5,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "7872957": {
+  "name": "K.O.",
+  "rating": 1461.5,
+  "games": 9,
+  "recent_winrate": 0.333
+ },
+ "10151691": {
+  "name": " \u0411\u0430\u0440\u043d\u0438 team",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10158044": {
+  "name": "CHIDORI STORM",
+  "rating": 1529.7,
+  "games": 4,
+  "recent_winrate": 0.75
+ },
+ "10130295": {
+  "name": "Rakuzan Team",
+  "rating": 1498.7,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "9316996": {
+  "name": "\u041b\u0435\u0441\u043d\u0430\u044f \u0411\u0440\u0430\u0442\u0432\u0430",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10144959": {
+  "name": "IGNARUS VICTORIARUM",
+  "rating": 1514.5,
+  "games": 3,
+  "recent_winrate": 0.667
+ },
+ "9538742": {
+  "name": "MUIV x 2RR",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "7956201": {
+  "name": "domennaya pech",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "10157552": {
+  "name": "team squirt",
+  "rating": 1483.3,
+  "games": 3,
+  "recent_winrate": 0.333
+ },
+ "10157723": {
+  "name": "Team Sparta",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10157844": {
+  "name": "Vorpal Sword 2.0",
+  "rating": 1483.9,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9467170": {
+  "name": "SnakeHole",
+  "rating": 1500.7,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "10163444": {
+  "name": "peRsona team",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10163438": {
+  "name": "IAZICHKI",
+  "rating": 1515.4,
+  "games": 3,
+  "recent_winrate": 0.667
+ },
+ "10075725": {
+  "name": " teaM Supports",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10163435": {
+  "name": "BoomBoys",
+  "rating": 1576.5,
+  "games": 5,
+  "recent_winrate": 1.0
+ },
+ "7173025": {
+  "name": "white give",
+  "rating": 1484.7,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "8766111": {
+  "name": "Rems Isekai Adventure",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "9271656": {
+  "name": "God King Empty Cloud and his minions",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10162622": {
+  "name": "CDUB Esports",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10026281": {
+  "name": "Team Epoch",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "7626304": {
+  "name": "SAND KING G\u00d3MEZ",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "8133215": {
+  "name": "Sand King Gomez",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "8124644": {
+  "name": "Golden Wolves",
+  "rating": 1525.5,
+  "games": 2,
+  "recent_winrate": 1.0
+ },
+ "8421759": {
+  "name": "PANDA 5",
+  "rating": 1473.4,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "8179443": {
+  "name": "Bro fro destoryer",
+  "rating": 1515.3,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "10157851": {
+  "name": "SUPER BAOBAO",
+  "rating": 1513.8,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "9995872": {
+  "name": "TEAM DK",
+  "rating": 1533.1,
+  "games": 2,
+  "recent_winrate": 1.0
+ },
+ "10149530": {
+  "name": "L1GA TEAM",
+  "rating": 1515.0,
+  "games": 7,
+  "recent_winrate": 0.571
+ },
+ "10158550": {
+  "name": "Poor Rangers",
+  "rating": 1555.0,
+  "games": 5,
+  "recent_winrate": 0.8
+ },
+ "9678463": {
+  "name": "Estar Backs",
+  "rating": 1539.2,
+  "games": 12,
+  "recent_winrate": 0.6
+ },
+ "8965331": {
+  "name": "Chandogs",
+  "rating": 1462.4,
+  "games": 7,
+  "recent_winrate": 0.286
+ },
+ "10163747": {
+  "name": "Lu Lu Aung Enjoyer",
+  "rating": 1515.3,
+  "games": 5,
+  "recent_winrate": 0.6
+ },
+ "9600331": {
+  "name": "Zetta Games",
+  "rating": 1473.7,
+  "games": 6,
+  "recent_winrate": 0.333
+ },
+ "9973656": {
+  "name": "Red Hot Chili Pibble",
+  "rating": 1494.9,
+  "games": 8,
+  "recent_winrate": 0.5
+ },
+ "10041696": {
+  "name": "sifr00",
+  "rating": 1484.8,
+  "games": 5,
+  "recent_winrate": 0.4
+ },
+ "9505264": {
+  "name": "Elite Eclipse",
+  "rating": 1487.4,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9767951": {
+  "name": "Eye Gaming",
+  "rating": 1497.4,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "9628721": {
+  "name": "Teiko",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "9839211": {
+  "name": "Dominion",
+  "rating": 1473.1,
+  "games": 2,
+  "recent_winrate": 0.0
+ },
+ "8254145": {
+  "name": "Execration",
+  "rating": 1508.3,
+  "games": 9,
+  "recent_winrate": 0.556
+ },
+ "10157986": {
+  "name": "D Family",
+  "rating": 1410.1,
+  "games": 12,
+  "recent_winrate": 0.2
+ },
+ "10150434": {
+  "name": "DIREBORN",
+  "rating": 1506.0,
+  "games": 8,
+  "recent_winrate": 0.5
+ },
+ "10164102": {
+  "name": "Stormrage",
+  "rating": 1453.5,
+  "games": 5,
+  "recent_winrate": 0.2
+ },
+ "10164106": {
+  "name": "Silent Shadows",
+  "rating": 1547.4,
+  "games": 4,
+  "recent_winrate": 1.0
+ },
+ "10163501": {
+  "name": "Ec1ipse",
+  "rating": 1417.4,
+  "games": 7,
+  "recent_winrate": 0.143
+ },
+ "9717312": {
+  "name": "Silent Shadows",
+  "rating": 1517.7,
+  "games": 2,
+  "recent_winrate": 1.0
+ },
+ "9948367": {
+  "name": "Team Spirit Academy",
+  "rating": 1474.6,
+  "games": 3,
+  "recent_winrate": 0.333
+ },
+ "10164643": {
+  "name": "Summer Bear",
+  "rating": 1481.7,
+  "games": 7,
+  "recent_winrate": 0.429
+ },
+ "10163973": {
+  "name": "4ikibamboni",
+  "rating": 1539.4,
+  "games": 5,
+  "recent_winrate": 0.8
+ },
+ "10102001": {
+  "name": " \u041f\u0410\u041e \u041c\u041e\u0421\u042d\u041d\u0415\u0420\u0413\u041e",
+  "rating": 1441.6,
+  "games": 4,
+  "recent_winrate": 0.0
+ },
+ "9291486": {
+  "name": "TeammateArena",
+  "rating": 1530.5,
+  "games": 2,
+  "recent_winrate": 1.0
+ },
+ "10143469": {
+  "name": "\u0413\u0430\u0437\u0438\u043a\u0438",
+  "rating": 1494.9,
+  "games": 4,
+  "recent_winrate": 0.5
+ },
+ "10169967": {
+  "name": "\u0410\u0413\u041f\u0417",
+  "rating": 1533.0,
+  "games": 2,
+  "recent_winrate": 1.0
+ },
+ "10032769": {
+  "name": "Sanya ssssqd",
+  "rating": 1516.0,
+  "games": 3,
+  "recent_winrate": 0.667
+ },
+ "10150291": {
+  "name": "GOD SYSTEM",
+  "rating": 1516.0,
+  "games": 1,
+  "recent_winrate": 1.0
+ },
+ "9467264": {
+  "name": "MakeevkaTeam",
+  "rating": 1500.0,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "9554829": {
+  "name": "Only win?",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "8815927": {
+  "name": "KULAK TEAM",
+  "rating": 1498.6,
+  "games": 2,
+  "recent_winrate": 0.5
+ },
+ "10143705": {
+  "name": "Crystallis ",
+  "rating": 1484.7,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10169971": {
+  "name": "GHOULCKOE",
+  "rating": 1519.3,
+  "games": 3,
+  "recent_winrate": 0.667
+ },
+ "10138069": {
+  "name": "Sixseven Team",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10137019": {
+  "name": "DayDreams",
+  "rating": 1485.5,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "9433599": {
+  "name": "322",
+  "rating": 1482.6,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10034132": {
+  "name": "Ositos Tilteados",
+  "rating": 1487.3,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10170167": {
+  "name": "Nande+4",
+  "rating": 1485.8,
+  "games": 3,
+  "recent_winrate": 0.333
+ },
+ "10081473": {
+  "name": "F-150",
+  "rating": 1527.9,
+  "games": 2,
+  "recent_winrate": 1.0
+ },
+ "9834545": {
+  "name": "Eye Gaming",
+  "rating": 1489.3,
+  "games": 1,
+  "recent_winrate": 0.0
+ },
+ "10170329": {
+  "name": "Eva",
+  "rating": 1484.0,
+  "games": 1,
+  "recent_winrate": 0.0
+ }
+}
